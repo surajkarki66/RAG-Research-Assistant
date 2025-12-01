@@ -1,6 +1,6 @@
 # RAG Researcher
 
-A sophisticated Retrieval-Augmented Generation (RAG) system for analyzing and understanding research papers using local AI models.
+A Retrieval-Augmented Generation (RAG) system for analyzing and understanding research papers using local AI models.
 
 ## 🚀 Features
 
